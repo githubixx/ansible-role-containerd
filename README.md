@@ -95,8 +95,8 @@ containerd_binary_directory: "/usr/local/bin"
 # Location of containerd configuration file
 containerd_config_directory: "/etc/containerd"
 
-# Directory to store the archive
-containerd_tmp_directory: "{{ lookup('env', 'TMPDIR') | default('/tmp', true) }}"
+# Dedicated directory on the target for the archive. The role sets its mode to 0700.
+containerd_tmp_directory: "/var/cache/ansible-containerd"
 
 # Owner/group of "containerd" binaries. If the variables are not set
 # the resulting binary will be owned by the current user.

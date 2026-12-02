@@ -18,6 +18,7 @@
   tags:
     - containerd-install
     - containerd-config
+    - containerd-download
 
 - name: Downloading containerd archive
   ansible.builtin.get_url:
