@@ -5,6 +5,11 @@ SPDX-License-Identifier: GPL-3.0-or-later
 
 # Changelog
 
+## Unreleased
+
+- **UPDATE**
+  - use a dedicated directory on the target for containerd downloads; set `containerd_tmp_directory` to retain a custom staging directory
+
 ## 0.19.1+2.4.2
 
 - **UPDATE**
